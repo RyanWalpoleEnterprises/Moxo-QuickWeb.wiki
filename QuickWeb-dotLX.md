@@ -1,0 +1,1 @@
+This is the landing page for Moxo QuickWeb for dotLX.
