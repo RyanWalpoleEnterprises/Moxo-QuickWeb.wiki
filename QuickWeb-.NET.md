@@ -8,4 +8,4 @@ QuickWeb for .NET allows you to turn your existing web-app into a native .NET Wi
 * [Customisation Options (in Moxo QuickWeb Studio)](https://github.com/RyanWalpoleEnterprises/Moxo-QuickWeb/wiki/%5B.NET%5D-Creating-a-New-Project---Customisation-Options)
 * [Advanced Customisation Options (in Visual Studio)](https://github.com/RyanWalpoleEnterprises/Moxo-QuickWeb/wiki/%5B.NET%5D-Advanced-Customisation-Options-with-Visual-Studio)
 * [Build and Compile your Moxo .NET App](https://github.com/RyanWalpoleEnterprises/Moxo-QuickWeb/wiki/%5B.NET%5D-Build-and-Compile-Your-Web-App)
-* [Distributing your Moxo .NET App](#)
+* [Distributing your Moxo .NET App](https://github.com/RyanWalpoleEnterprises/Moxo-QuickWeb/wiki/%5B.NET%5D-Distributing-and-Publishing-your-Moxo-Web-App)
