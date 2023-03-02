@@ -1,4 +1,4 @@
-_Moxo_ and _Moxo QuickWeb Studio_ are software products of Ryan Walpole Enterprises.
+_Moxo_ and _Moxo QuickWeb Studio_ are software products of Ryan Walpole Enterprises. _dotLX_ and _Code LX_ are products of Ryan Walpole Enterprises.
 
 _.NET_ and the _.NET Framework_, along with _Visual Studio_ and _C#_ are products of Microsoft Corporation.
 
