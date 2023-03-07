@@ -1,3 +1,6 @@
+## Error Codes for Moxo QuickWeb Studio
+Type CTRL+F and type your error code to search this document for your exact error code, or scroll through the list below. If you've found an error that did not contain an error code or you've run into an unhandled exception, please report it [here](https://github.com/RyanWalpoleEnterprises/Moxo-QuickWeb/issues).
+
 | Error Code     	| Error                                                                                                                       	| Details                                                                     	| dotLX 	| .NET 	|
 |----------------	|-----------------------------------------------------------------------------------------------------------------------------	|-----------------------------------------------------------------------------	|-------	|------	|
 | MOXDLX035A     	| ``program.clx`` not found or configured correctly.                                                                          	| - The program.clx file is missing, empty or configured incorrectly          	| ✅     	|      	|
