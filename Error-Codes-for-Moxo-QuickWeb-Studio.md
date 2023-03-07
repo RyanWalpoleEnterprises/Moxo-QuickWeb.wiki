@@ -1,9 +1,6 @@
-## Error Codes for Moxo QuickWeb Studio
-Type CTRL+F and type your error code into the search box to lookup your error code, or scroll the list below:
-
 | Error Code     	| Error                                                                                                                       	| Details                                                                     	| dotLX 	| .NET 	|
 |----------------	|-----------------------------------------------------------------------------------------------------------------------------	|-----------------------------------------------------------------------------	|-------	|------	|
 | MOXDLX035A     	| ``program.clx`` not found or configured correctly.                                                                          	| - The program.clx file is missing, empty or configured incorrectly          	| ✅     	|      	|
 | MOXDLX035A-01E 	| The ``Settings.WindowWidth`` or ``Settings.WindowHeight`` values are configured incorrectly.                                	| - The program.clx file contains invalid or incorrectly configured values.   	| ✅     	|      	|
 | MOXDLX035A-01F 	| The ``Settings.BackEnabled``, ``Settings.ForwardEnabled`` or ``Settings.RefreshEnabled`` values are configured incorrectly. 	| - The program.clx file contains invalid or incorrectly configured values.   	| ✅     	|      	|
-| MOXDLX035A-01G 	| The ``Settings.WebViewURL`` value is configured incorrectly.                                                                	| - The program.clx file contains an invalid or incorrectly configured value. 	|       	|      	|
+| MOXDLX035A-01G 	| The ``Settings.WebViewURL`` value is configured incorrectly.                                                                	| - The program.clx file contains an invalid or incorrectly configured value. 	| ✅     	|      	|
