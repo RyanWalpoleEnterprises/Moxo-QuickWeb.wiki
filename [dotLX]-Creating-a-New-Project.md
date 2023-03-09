@@ -15,6 +15,7 @@ The first section; "Application Information" is populated by text fields that co
 | Application Version 	| The version of the application  that you are creating.                                                                                                	| 1.0                      	|
 | Developer           	| The name of the person or organisation  creating the application.                                                                                     	| Ryan Walpole Enterprises 	|
 | Publisher           	| The name of the person or organisation publishing the application. If the application is not being published, simply set this as the developer's name 	| Ryan Walpole Enterprises 	|
+| Icon | The Icon that you'd like to show up in the title-bar of the application and in the Windows taskbar. 	| default.ico [Browse-To] 	|
 
 ### Web-App Customisation
 Once you have completed the Application Information section, you can then customise your web-app. For more information on web-app customisation, [click here to read the dedicated article](https://github.com/RyanWalpoleEnterprises/Moxo-QuickWeb/wiki/%5BdotLX%5D-Creating-a-New-Project-%5BCustomisation-Options%5D)
