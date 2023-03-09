@@ -3,7 +3,11 @@
 ## Creating a New Project - Customisation Options
 When creating a new project in Moxo QuickWeb Studio, you have the ability to set certain options for your application. These customisation options are explained in detail, here on this page.
 
-![image](https://user-images.githubusercontent.com/69621127/223883386-777f20a4-553f-45d8-93af-aebd83577a28.png)
+<p align="center">
+<br>
+<img src="https://user-images.githubusercontent.com/69621127/223885048-4906811f-81c4-4342-bef3-44c51abdfe84.png">
+<br>
+</p>
 
 **App URL:** The App URL textbox field is responsible for customising the URL that the application will target. This URL should be the destination of the web-application that you wish to turn into a Windows application.
 
