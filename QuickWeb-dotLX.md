@@ -7,3 +7,4 @@ QuickWeb for dotLX allows you to run your existing web-app on Windows, natively,
 * [Creating a New Project](https://github.com/RyanWalpoleEnterprises/Moxo-QuickWeb/wiki/%5BdotLX%5D-Creating-a-New-Project)
 * [Customisation Options](https://github.com/RyanWalpoleEnterprises/Moxo-QuickWeb/wiki/%5BdotLX%5D-Creating-a-New-Project-%5BCustomisation-Options%5D)
 * [Distributing your Moxo dotLX Web-App](https://github.com/RyanWalpoleEnterprises/Moxo-QuickWeb/wiki/%5BdotLX%5D-Distributing-and-Publishing-your-Moxo-Web-App)
+* [Updating and Editing your Moxo dotLX Web-App](https://github.com/RyanWalpoleEnterprises/Moxo-QuickWeb/wiki/%5BdotLX%5D-Updating-and-Editing-your-Moxo-dotLX-App)
