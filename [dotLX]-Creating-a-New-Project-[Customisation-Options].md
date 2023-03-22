@@ -37,4 +37,8 @@ There is no visible default value for these options, however, if the user does a
 | Include a Refresh Button | true [checked]                                             |
 
 ## Custom Icon Support
-This documentation is coming soon.
+Moxo QuickWeb Studio for dotLX allows the user to select a custom icon that will be used in the title bar of the application and in the Windows taskbar. By default, if the user does not supply an icon it will use the Moxo default. Pictured below, is a workflow where the user has started with the default icon, clicked browse, and replaced it with a ChatGPT icon.
+
+![WorkflowCustomIcon](https://user-images.githubusercontent.com/69621127/226779379-91d12acd-dc30-49e4-9430-f51d96dd8866.png)
+
+The file must be an ICO file. If the user wants to supply a PNG image, they must first convert the image to an ICO file using a conversion tool like [CloudConvert](https://cloudconvert.com/png-to-ico). Simply changing the file extension will not suffice. As of version 230303, the application will warn the user when it detects an ICO file with a different MIME type.
