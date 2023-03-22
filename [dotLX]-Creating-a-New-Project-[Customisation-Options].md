@@ -35,3 +35,6 @@ There is no visible default value for these options, however, if the user does a
 | Include a Back Button    | true [checked]                                       	|
 | Include a Forward Button | true [checked]                                             |
 | Include a Refresh Button | true [checked]                                             |
+
+## Custom Icon Support
+This documentation is coming soon.
